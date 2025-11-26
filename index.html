@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>NeoManga Store — Mangas & Figuras de Anime</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Tienda especializada en mangas y figuras de anime con estética cyberpunk." />
+
+  <!-- Tipografías: cuerpo + reloj/HUD -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Enlace skip para accesibilidad -->
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <!-- HEADER HUD -->
+  <header class="site-header" id="top">
+    <div class="site-header__scanlines"></div>
+
+    <div class="site-header__inner">
+      <div class="site-header__brand">
+        <span class="site-header__logo" aria-hidden="true">NM</span>
+        <div class="site-header__brand-text">
+          <span class="site-header__brand-name">NeoManga Store</span>
+          <span class="site-header__brand-tagline">Mangas &amp; Figuras de Anime</span>
+        </div>
+      </div>
+
+      <button
+        class="site-header__toggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+      </button>
+
+      <nav
+        class="site-nav"
+        id="primary-nav"
+        role="navigation"
+        aria-label="Navegación principal"
+      >
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="#hero">Home</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="#about">Quiénes somos</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="#products">Productos</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="#brands">Marcas / Clientes</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="site-header__hud" aria-label="Información en tiempo real">
+        <div
+          class="site-header__clock"
+          aria-label="Hora actual"
+          aria-live="polite"
+        >
+          --
+        </div>
+
+        <!-- <div
+          class="site-header__status"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <span class="site-header__location">Detectando ubicación…</span>
+          <span class="site-header__weather">Clima: --</span>
+        </div>
+      </div> -->
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section
+      class="hero js-reveal"
+      id="hero"
+      aria-labelledby="hero-title"
+    >
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Bienvenido al distrito otaku</p>
+          <h1 class="hero__title glitch-text" id="hero-title">
+            Mangas y figuras de <span class="hero__title-accent">otro universo</span>
+          </h1>
+          <p class="hero__subtitle">
+            Colecciones exclusivas, ediciones limitadas y figuras que parecen
+            salir directamente de tu anime favorito. Todo envuelto en una
+            estética <strong>cyberpunk</strong>.
+          </p>
+
+          <div class="hero__actions">
+            <a
+              class="button button--primary hero__cta"
+              href="#products"
+            >
+              Ver productos
+            </a>
+            <a
+              class="button button--ghost"
+              href="#about"
+            >
+              Conocer la tienda
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <!-- TODO: Reemplazar esta imagen por una ilustración propia de la tienda -->
+          <!-- Ejemplo: <img src="/assets/img/hero-anime-figurine.png" alt="Figura de anime cyberpunk" /> -->
+          <img
+            src="./assets/estante2.jpg"
+            class="hero__image"
+            alt="Figuras de anime iluminadas con luces de neón"
+          />
+          <div class="hero__glow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section
+      class="section section--padded js-reveal"
+      id="about"
+      aria-labelledby="about-title"
+    >
+      <div class="section__inner">
+        <header class="section__header">
+          <h2 class="section__title">Quiénes somos</h2>
+          <p class="section__subtitle">
+            Una tienda creada por fans del manga y el anime, para fans.
+          </p>
+        </header>
+
+        <div class="section__content section__content--two-cols">
+          <p>
+            En <strong>NeoManga Store</strong> seleccionamos cuidadosamente
+            nuestras colecciones para asegurar la mejor calidad: desde
+            <em>tankōbon</em> clásicos hasta ediciones especiales con sobrecubierta
+            holográfica, pasando por figuras articuladas, <em>nendoroids</em> y
+            estatuas premium.
+          </p>
+          <p>
+            Suministramos productos oficiales de las principales editoriales y
+            fabricantes. Cada semana desbloqueamos nuevas llegadas directamente
+            desde Japón y otros puntos del multiverso otaku.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARRUSEL DE LOGOS (Marcas / Clientes) -->
+    <section
+      class="client-logos js-reveal"
+      id="brands"
+      aria-labelledby="brands-title"
+    >
+      <div class="client-logos__inner">
+        <header class="client-logos__header">
+          <h2 class="client-logos__title" id="brands-title">
+            Marcas y clientes
+          </h2>
+          <p class="client-logos__subtitle">
+            Trabajamos con marcas oficiales para traerte productos auténticos.
+          </p>
+        </header>
+
+        <div class="client-logos__viewport" tabindex="0" aria-label="Carrusel de marcas">
+          <div class="client-logos__track">
+            <!-- TODO: Reemplazar las imágenes por logos reales de editoriales / marcas -->
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Shonen Jump"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Kodansha"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Banpresto"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Good Smile Company"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Bandai"
+                loading="lazy"
+              />
+            </a>
+
+            <!-- Duplicados para efecto loop infinito -->
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Shonen Jump"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Kodansha"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Banpresto"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Good Smile Company"
+                loading="lazy"
+              />
+            </a>
+            <a href="#!" class="client-logos__item">
+              <img
+                src="./assets/panini.png"
+                alt="Bandai"
+                loading="lazy"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LISTA DE PRODUCTOS ALTERNADOS -->
+    <section
+      class="section section--padded js-reveal"
+      id="products"
+      aria-labelledby="products-title"
+    >
+      <div class="section__inner">
+        <header class="section__header">
+          <h2 class="section__title" id="products-title">
+            Productos destacados
+          </h2>
+          <p class="section__subtitle">
+            Mangas, figuras y coleccionables seleccionados para ti.
+          </p>
+        </header>
+
+        <div class="product-list">
+          <!-- PRODUCTO 1 -->
+          <article class="product-card product-card--alt-left js-reveal" aria-label="Producto: Colección manga shonen">
+            <div class="product-card__media">
+              <!-- TODO: Reemplazar por imagen del producto real -->
+              <img
+                src="./assets/estante.jpg"
+                alt="Colección de mangas shōnen en estante"
+                class="product-card__image"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Colección Shōnen Neo City</h3>
+              <p class="product-card__description">
+                Paquete especial de mangas shōnen con portada alternativa
+                metalizada y detalles fluorescentes. Incluye un marcador de
+                páginas holográfico.
+              </p>
+              <ul class="product-card__features">
+                <li>Edición limitada</li>
+                <li>Portadas holográficas</li>
+                <li>Disponible en japonés y español</li>
+              </ul>
+              <button class="button button--secondary product-card__button" type="button">
+                Ver detalles
+              </button>
+            </div>
+          </article>
+
+          <!-- PRODUCTO 2 -->
+          <article class="product-card product-card--alt-right js-reveal" aria-label="Producto: Figura coleccionable">
+            <div class="product-card__media">
+              <!-- TODO: Reemplazar por imagen del producto real -->
+              <img
+                src="./assets/mecha.jpg"
+                alt="Figura de personaje de anime con fondo neón"
+                class="product-card__image"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Figura Cyber Mecha Hero</h3>
+              <p class="product-card__description">
+                Figura articulada con base iluminada por LED RGB. Perfecta para
+                vitrinas y setups de escritorio con estética gamer/cyberpunk.
+              </p>
+              <ul class="product-card__features">
+                <li>Altura: 24 cm</li>
+                <li>Base con iluminación LED</li>
+                <li>Incluye manos y rostros intercambiables</li>
+              </ul>
+              <button class="button button--secondary product-card__button" type="button">
+                Añadir a la wish-list
+              </button>
+            </div>
+          </article>
+
+          <!-- PRODUCTO 3 -->
+          <article class="product-card product-card--alt-left js-reveal" aria-label="Producto: Box set edición de lujo">
+            <div class="product-card__media">
+              <!-- TODO: Reemplazar por imagen del producto real -->
+              <img
+                src="./assets/neobox.jpg"
+                alt="Box set de manga edición especial"
+                class="product-card__image"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Box Set Neo-Tokyo Legends</h3>
+              <p class="product-card__description">
+                Box set edición de lujo con arte interior exclusivo, póster
+                desplegable y certificado numerado.
+              </p>
+              <ul class="product-card__features">
+                <li>Incluye póster doble cara</li>
+                <li>Numerado individualmente</li>
+                <li>Papel de alta gramatura</li>
+              </ul>
+              <button class="button button--secondary product-card__button" type="button">
+                Ver disponibilidad
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÚLTIMA SECCIÓN: VIDEO + TEXTO -->
+    <section
+      class="story js-reveal"
+      id="story"
+      aria-labelledby="story-title"
+    >
+      <div class="story__inner">
+        <div class="story__content">
+          <h2 class="story__title" id="story-title">
+            Vive la experiencia NeoManga
+          </h2>
+          <p class="story__text">
+            Nuestra tienda física está diseñada como un pequeño callejón de
+            <em>Neo-Tokyo</em>: neones, paneles holográficos y vitrinas llenas
+            de figuras. Si no puedes visitarnos en persona, nuestro tour virtual
+            te lleva entre estanterías de mangas y colecciones exclusivas.
+          </p>
+          <p class="story__text">
+            Haz play en el video para explorar la tienda y sentir la atmósfera
+            que combina lo mejor de la cultura otaku con un futuro distópico y
+            luminoso.
+          </p>
+        </div>
+        <div class="story__media">
+          <!-- TODO: Reemplazar el src por el video real de la tienda -->
+          <div class="story__video-wrapper">
+            <iframe
+              class="story__video"
+              src="https://www.youtube.com/embed/eAz4i0jT4aQ?si=ilwWR9_nnKA7EYhp"
+              title="Tour virtual NeoManga Store"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy">
+        &copy; <span id="year"></span> NeoManga Store. Todos los derechos reservados.
+      </p>
+      <a href="#hero" class="button button--secondary product-card__button">Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
